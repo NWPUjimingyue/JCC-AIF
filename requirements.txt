@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+# CPO baseline training only
+jax
+# software-in-the-loop runs only
+pymavlink
