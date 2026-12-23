@@ -56,7 +56,7 @@ BCOL = {"mcc": METH["JCC-AIF"]["c"], "ccmpc": METH["CC-MPC"]["c"], "lagr": METH[
 KK = ["mcc", "ccmpc", "lagr", "soft10", "soft50", "pcbf1", "cbf1", "ce1", "ce2"]; NM = [BLAB[k] for k in KK]
 S = {}
 wd_ = 0.26
-OUT = [dict(fc="#0072BD"), dict(fc="#D95319", hatch="////"), dict(fc="#6E6E6E", hatch="xxxx")]
+OUT = [dict(fc=EZ_C), dict(fc="white", hatch="////"), dict(fc="k")]
 for i, key in enumerate(KK):
     rr = mc[key]["res"]; N = len(rr); c = BCOL[key]
     vals = [sum(r["entered"] for r in rr), sum(r["launches"] > 0 for r in rr), sum(r["hits"] > 0 for r in rr)]

@@ -53,10 +53,10 @@ plt.rcParams.update({
 # fixed categorical order (validated palette); secondary encoding via line style / marker
 METH = {
     "JCC-AIF":  dict(c="#0072BD", ls="-",  mk="o"),
-    "L-AIF":    dict(c="#4DBEEE", ls=(0, (5, 1.5)), mk="d"),
+    "L-AIF":    dict(c="#2B8FD4", ls=(0, (5, 1.5)), mk="d"),
     "Soft-AIF": dict(c="#D95319", ls="--", mk="s"),
     "CC-MPC":   dict(c="#7E2F8E", ls="-.", mk="^"),
-    "PC-CC":    dict(c="#C51B7D", ls=":",  mk="D"),
+    "PC-CC":    dict(c="#4D4D4D", ls=":",  mk="D"),
     "CBF":      dict(c="#5B3219", ls=(0, (5, 1, 1, 1)), mk="v"),
     "P-CBF":    dict(c="#A0522D", ls=(0, (3, 1, 1, 1, 1, 1)), mk="<"),
     "CE-CZ":    dict(c="#000000", ls=(0, (3, 1)), mk="P"),

@@ -58,7 +58,7 @@ panel_label(ax, "a)")
 # b) one-step subproblem: clearance against margin std, 61 headings, three risk levels
 T3 = pickle.load(open(R + "thm3_check.pkl", "rb"))
 ax = A[0, 1]; HB = []
-for dl, mk, col, lsd in [(1e-2, "o", "#4DBEEE", (0, (4, 1.5))), (1e-3, "s", "#0072BD", (0, (6, 1.5, 1.5, 1.5))), (1e-4, "^", "#000000", "-")]:
+for dl, mk, col, lsd in [(1e-2, "o", "#6E6E6E", (0, (4, 1.5))), (1e-3, "s", "#0072BD", (0, (6, 1.5, 1.5, 1.5))), (1e-4, "^", "#000000", "-")]:
     rr = [r for r in T3 if r["grid"] == "fine" and r["delta"] == dl]
     sv = np.array([r["s"] for r in rr]); gv = np.array([r["gbar"] for r in rr]); okc = np.array([r["improving_nb"] for r in rr])
     ax.plot(sv[okc], gv[okc], ls="none", marker=mk, ms=2.4, mfc="none", mec=col, mew=0.55)
@@ -97,7 +97,7 @@ for d in Dp:
         if d["binding"][k] and np.isfinite(d["S1"][k]):
             pts.append((np.linalg.eigvalsh(np.linalg.inv(d["P"][k])).min(), d["S1"][k], k * C.DT))
 pts = np.array(pts)
-TG = [(0, 400, "o", "#4DBEEE", r"$t<400$ s"), (400, 800, "s", "#0072BD", r"$400\leq t<800$ s"), (800, 1e9, "^", "#000000", r"$t\geq800$ s")]
+TG = [(0, 400, "o", "#6E6E6E", r"$t<400$ s"), (400, 800, "s", "#0072BD", r"$400\leq t<800$ s"), (800, 1e9, "^", "#000000", r"$t\geq800$ s")]
 HD = []
 for t0, t1, mk, col, lab in TG:
     m = (pts[:, 2] >= t0) & (pts[:, 2] < t1)
