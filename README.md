@@ -11,5 +11,9 @@ Around Uncertain Capture Zones".
 | `analysis/` | Table 3 (`gen_tab_main.py`), numbers quoted in the text (`summ_all.py`) and checks of Theorem 3 (`thm3_check.py`) |
 | `figures/` | scripts of Figs. 2 to 6, see `figures/README.md` |
 
-Requirements: Python 3.9+, numpy, scipy, matplotlib; pymavlink and an ArduPlane SITL build for
-the software-in-the-loop runs.
+Requirements: Python 3.9+, numpy, scipy, matplotlib (see `requirements.txt`); jax for training the CPO
+baseline; pymavlink and an ArduPlane SITL build for the software-in-the-loop runs.
+
+## License
+
+MIT License, see `LICENSE`.
